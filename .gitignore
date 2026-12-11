@@ -10,3 +10,4 @@ supabase/.temp/
 .vercel/
 .vercel
 .env*
+!/.env.example
