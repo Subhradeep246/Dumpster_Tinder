@@ -1,0 +1,2 @@
+[functions.dt-item-voice]
+verify_jwt = true

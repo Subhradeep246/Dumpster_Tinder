@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+.vercel
+.env
+.env.*
+supabase
+tests
+work
+*.tsbuildinfo
